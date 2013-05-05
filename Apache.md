@@ -9,3 +9,6 @@
 
 ### Authentication
 * [Apache2 Basic Authentication](http://doc.norang.ca/apache-basic-auth.html)
+
+### Balancing
+* [Tomcat secure sessions with AJP and HTTP protocols using Apache proxy balancer](http://www.samuliheljo.com/blog/tag/liferay/)
