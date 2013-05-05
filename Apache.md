@@ -1,7 +1,11 @@
-# htaccess
+### Core
+* [Apache Core Features](http://httpd.apache.org/docs/2.2/mod/core.html)
+* [Apache Module mod_proxy](http://httpd.apache.org/docs/2.2/mod/mod_proxy.html)
+
+### htaccess
 * [htaccess Cheatsheet](http://www.thejackol.com/htaccess-cheatsheet/)
 * [Apache Authentication in htaccess](http://www.askapache.com/htaccess/apache-authentication-in-htaccess.html)
 * [Apache Module mod_authz_host](http://httpd.apache.org/docs/2.2/mod/mod_authz_host.html)
 
-# Authentication
+### Authentication
 * [Apache2 Basic Authentication](http://doc.norang.ca/apache-basic-auth.html)
