@@ -1,3 +1,6 @@
+# References
+* [MySQL Cheat Sheet](http://www.addedbytes.com/cheat-sheets/mysql-cheat-sheet/)
+
 # Create a Database
 
 ## To create from scratch
