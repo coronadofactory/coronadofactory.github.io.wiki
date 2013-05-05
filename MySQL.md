@@ -5,8 +5,8 @@
 Let me use the following names:
 `mydata` as database name, `joe` as user name and `changesoon` as password.
 
-   create database mydata;
-   create user joe identified by 'changesoon'; 
+     create database mydata;
+     create user joe identified by 'changesoon'; 
 
    use mysql;
    update user set password=PASSWORD("changesoon") where User='joe';
