@@ -1,0 +1,1 @@
+[htaccess Cheatsheet](http://www.thejackol.com/htaccess-cheatsheet/)
