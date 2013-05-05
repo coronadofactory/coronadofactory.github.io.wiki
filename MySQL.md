@@ -8,17 +8,17 @@ Let me use the following names:
      create database mydata;
      create user joe identified by 'changesoon'; 
 
-   use mysql;
-   update user set password=PASSWORD("changesoon") where User='joe';
-   grant all privileges on mydata.* to joe@localhost;
+     use mysql;
+     update user set password=PASSWORD("changesoon") where User='joe';
+     grant all privileges on mydata.* to joe@localhost;
 
-   flush privileges;
+     flush privileges;
    
    
 ## To access from outside
 
-   grant all privileges on mydata.* to joe@'%';
-   flush privileges;
+     grant all privileges on mydata.* to joe@'%';
+     flush privileges;
 
 # Using russian language
 
@@ -26,14 +26,14 @@ To manage russian characters the better option is user UTF-8.
 ## To convert column
 Let me use the following names: `customers` as table name and `city` as column name, 
 
-   alter table customers 
-   modify city varchar(100) character 
-   set utf8 collate utf8_general_ci;
+     alter table customers 
+     modify city varchar(100) character 
+     set utf8 collate utf8_general_ci;
 
 
 ## To query data
 Let me use `field` *String* variable with russian characters inside to find a city:
 When user like command the option to use is:
 
-   select * from customers
-    where city convert('%" + field + "%' using utf8);
+     select * from customers
+      where city convert('%" + field + "%' using utf8);
