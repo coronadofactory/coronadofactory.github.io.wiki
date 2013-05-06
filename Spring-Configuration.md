@@ -1,4 +1,4 @@
-### Using files properties dependin on context:
+### Using files properties depending on context:
 
 For .war name:
 
