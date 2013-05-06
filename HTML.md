@@ -1,6 +1,6 @@
 ### References
 
-[HTML5 Wallpapers](http://html5-showcase.com/html5-wallpaper/)
+* [HTML5 Wallpapers](http://html5-showcase.com/html5-wallpaper/)
 
 ### Support Spanish character
 Just include the following meta in the `<header>` section:
