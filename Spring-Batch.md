@@ -1,0 +1,1 @@
+* [Batch Applications for the Java Platform](https://java.net/downloads/jbatch/JSR%20352%20Proposed%20Final%20Draft%20v1.pdf)
