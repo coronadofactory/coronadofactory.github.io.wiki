@@ -1,5 +1,6 @@
-### Using files properties depend on context:
+### Using files properties dependin on context:
 
+For .war name:
      <context:property-placeholder properties-ref="props" />
      <util:properties id="props" location="classpath:/META-INF#{servletContext.contextPath}.properties"/>
 
