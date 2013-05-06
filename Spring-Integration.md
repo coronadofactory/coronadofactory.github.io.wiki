@@ -1,0 +1,1 @@
+* [Spring Integration in 10 minutes](http://blog.springsource.org/2009/02/13/982/)
