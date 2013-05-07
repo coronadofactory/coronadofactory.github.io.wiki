@@ -2,6 +2,9 @@
 * [Apache Core Features](http://httpd.apache.org/docs/2.2/mod/core.html)
 * [Apache Module mod_proxy](http://httpd.apache.org/docs/2.2/mod/mod_proxy.html)
 
+### Servers
+* [VirtualHost Examples](http://httpd.apache.org/docs/2.2/vhosts/examples.html)
+
 ### htaccess
 * [htaccess Cheatsheet](http://www.thejackol.com/htaccess-cheatsheet/)
 * [Apache Authentication in htaccess](http://www.askapache.com/htaccess/apache-authentication-in-htaccess.html)
