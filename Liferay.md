@@ -13,3 +13,4 @@
 
 ### Velocity
 * [Access Objects from Velocity](http://www.liferay.com/community/wiki/-/wiki/Main/Access+Objects+from+Velocity)
+* [Custom Velocity Variables](http://www.liferay.com/community/wiki/-/wiki/Main/Custom+Velocity+Variables)
