@@ -1,7 +1,11 @@
-### Java API
+### Portlet API
+* [Liferay Configuration Mode](http://skzine.net/info/index.php?option=com_content&view=article&id=70:liferay-configuration-mode&catid=65:liferay-portlet-development&Itemid=41)
+
+### Portlet API
 * [Liferay developer guide](http://docs.liferay.com/portal/6.0/official/liferay-developer-guide-6.0.pdf)
 * [Liferay portlet development](http://liferay-book.googlecode.com/files/liferay-portlet-development.pdf)
 * [Portal Util class](http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/util/PortalUtil.html)
+
 
 ### Velocity
 * [Access Objects from Velocity](http://www.liferay.com/community/wiki/-/wiki/Main/Access+Objects+from+Velocity)
