@@ -1,5 +1,6 @@
 ### Java API
 * [Liferay developer guide](http://docs.liferay.com/portal/6.0/official/liferay-developer-guide-6.0.pdf)
+* [Liferay portlet development](http://liferay-book.googlecode.com/files/liferay-portlet-development.pdf)
 * [Portal Util class](http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/util/PortalUtil.html)
 
 ### Velocity
