@@ -1,5 +1,6 @@
 ### Portlet API
 * [Liferay Configuration Mode](http://skzine.net/info/index.php?option=com_content&view=article&id=70:liferay-configuration-mode&catid=65:liferay-portlet-development&Itemid=41)
+* [Add Config Page to Plugin Portlet](http://www.liferay.com/community/wiki/-/wiki/Main/Add+Config+Page+to+Plugin+Portlet)
 
 ### Portlet API
 * [Liferay developer guide](http://docs.liferay.com/portal/6.0/official/liferay-developer-guide-6.0.pdf)
