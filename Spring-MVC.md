@@ -9,9 +9,9 @@ Page definition, top:
        <html lang="en" xmlns="http://www.w3.org/1999/xhtml">
 
 URL definition:
-`
+
        <spring:url value="/" htmlEscape="true"/>
-`
+
 ### References
 * [16. Web MVC framework](http://static.springsource.org/spring/docs/3.1.0.RELEASE/spring-framework-reference/html/mvc.html)
 * [17. View technologies](http://static.springsource.org/spring/docs/3.1.0.RELEASE/spring-framework-reference/html/view.html)
