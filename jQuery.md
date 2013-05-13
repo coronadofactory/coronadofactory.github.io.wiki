@@ -2,6 +2,11 @@
 
 * [Not selector](http://api.jquery.com/not-selector/)
 * [Child And Sibling Selectors Example](http://www.mkyong.com/jquery/jquery-child-and-sibling-selectors-example/)
+* [Contains Selector Example](http://www.mkyong.com/jquery/jquery-contains-selector-example/)
+
+### Forms
+* [How To Check / Unchecked A Checkbox](http://www.mkyong.com/jquery/how-to-check-unchecked-a-checkbox-with-jquery/)
+* [How To Select A Radio Button](http://www.mkyong.com/jquery/how-to-select-a-radio-button-with-jquery/)
 
 ### Deferring
 
