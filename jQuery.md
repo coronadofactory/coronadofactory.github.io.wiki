@@ -1,5 +1,6 @@
 ### References
 
+* [Learning Center](http://learn.jquery.com)
 * [jQuery Visual Cheat Sheet](http://woork.blogspot.com.es/2009/09/jquery-visual-cheat-sheet.html?m=1)
 
 ### Selectors
@@ -31,4 +32,5 @@
 * [Promise Pipelines in JavaScript<](http://sitr.us/2012/07/31/promise-pipelines-in-javascript.html)
 
 ### Definitions
-[Plugins](http://learn.jquery.com/plugins/?rdfrom=http%3A%2F%2Fdocs.jquery.com%2Fmw%2Findex.php%3Ftitle%3DPlugins%2FAuthoring%26redirect%3Dno)
+* [Plugins](http://learn.jquery.com/plugins/?rdfrom=http%3A%2F%2Fdocs.jquery.com%2Fmw%2Findex.php%3Ftitle%3DPlugins%2FAuthoring%26redirect%3Dno)
+* [Why Use the Widget Factory](http://learn.jquery.com/jquery-ui/widget-factory/why-use-the-widget-factory/)
