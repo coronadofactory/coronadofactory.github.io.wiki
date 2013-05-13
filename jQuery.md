@@ -1,6 +1,11 @@
+### References
+
+* [jQuery Visual Cheat Sheet](http://woork.blogspot.com.es/2009/09/jquery-visual-cheat-sheet.html?m=1)
+
 ### Selectors
 
 * [Difference Between Find() And Children()](http://www.mkyong.com/jquery/difference-between-find-and-children-in-jquery/)
+* [Select Mutiple Elements](http://www.mkyong.com/jquery/select-mutiple-elements-in-jquery/)
 * [First Child & Last Child Selector](http://www.mkyong.com/jquery/jquery-first-child-last-child-selector-example/)
 * [Nth-Child Selector](http://www.mkyong.com/jquery/jquery-nth-child-selector-example/)
 * [Empty Selector](http://www.mkyong.com/jquery/jquery-empty-selector-example/) | [Not selector](http://api.jquery.com/not-selector/)
