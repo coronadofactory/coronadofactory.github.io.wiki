@@ -1,4 +1,15 @@
-*** Selectors
+### Selectors
 
 * [Not selector](http://api.jquery.com/not-selector/)
 * [Child And Sibling Selectors Example](http://www.mkyong.com/jquery/jquery-child-and-sibling-selectors-example/)
+
+### Deferring
+
+* [deferred.promise()](http://api.jquery.com/deferred.promise/)
+* [Using Deferred objects in jQuery 1.5+](http://richardneililagan.com/2011/05/using-deferred-objects-in-jquery-1-5/)
+* [How to use jQuery Deferred with custom events?](http://stackoverflow.com/questions/5009194/how-to-use-jquery-deferred-with-custom-events)
+* [Understanding JQuery.Deferred and Promise](http://joseoncode.com/2011/09/26/a-walkthrough-jquery-deferred-and-promise/)
+* [Promise Pipelines in JavaScript<](http://sitr.us/2012/07/31/promise-pipelines-in-javascript.html)
+
+### Definitions
+[Plugins](http://learn.jquery.com/plugins/?rdfrom=http%3A%2F%2Fdocs.jquery.com%2Fmw%2Findex.php%3Ftitle%3DPlugins%2FAuthoring%26redirect%3Dno)
