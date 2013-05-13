@@ -17,6 +17,11 @@
 * [How To Check / Unchecked A Checkbox](http://www.mkyong.com/jquery/how-to-check-unchecked-a-checkbox-with-jquery/)
 * [How To Select A Radio Button](http://www.mkyong.com/jquery/how-to-select-a-radio-button-with-jquery/)
 
+### Events
+
+* [Understanding Event Delegation](http://learn.jquery.com/events/event-delegation/)
+* [Introducing Custom Events](http://learn.jquery.com/events/introduction-to-custom-events/)
+
 ### Deferring
 
 * [deferred.promise()](http://api.jquery.com/deferred.promise/)
