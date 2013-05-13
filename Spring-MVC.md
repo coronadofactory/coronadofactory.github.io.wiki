@@ -31,3 +31,4 @@ Defining for java.lang.Exception error (web.xml):
 ### References
 * [16. Web MVC framework](http://static.springsource.org/spring/docs/3.1.0.RELEASE/spring-framework-reference/html/mvc.html)
 * [17. View technologies](http://static.springsource.org/spring/docs/3.1.0.RELEASE/spring-framework-reference/html/view.html)
+* [Spring MVC Exception Handling Example](http://www.mkyong.com/spring-mvc/spring-mvc-exception-handling-example/)
