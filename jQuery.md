@@ -5,6 +5,7 @@
 
 ### Selectors
 
+* [Writing efficient CSS selectors](http://csswizardry.com/2011/09/writing-efficient-css-selectors/)
 * [Difference Between Find() And Children()](http://www.mkyong.com/jquery/difference-between-find-and-children-in-jquery/)
 * [Select Mutiple Elements](http://www.mkyong.com/jquery/select-mutiple-elements-in-jquery/)
 * [First Child & Last Child Selector](http://www.mkyong.com/jquery/jquery-first-child-last-child-selector-example/)
