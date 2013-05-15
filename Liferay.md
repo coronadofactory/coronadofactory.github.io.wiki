@@ -10,6 +10,8 @@
 * [Liferay portlet development](http://liferay-book.googlecode.com/files/liferay-portlet-development.pdf)
 * [Portal Util class](http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/util/PortalUtil.html)
 
+### Portlet Sample
+* [Creating Portlets using Java Server Faces 2 and Liferay](http://www.hascode.com/2011/07/creating-portlets-with-java-server-faces-2-and-liferay/)
 
 ### Velocity
 * [Access Objects from Velocity](http://www.liferay.com/community/wiki/-/wiki/Main/Access+Objects+from+Velocity)
