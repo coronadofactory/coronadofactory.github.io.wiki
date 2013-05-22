@@ -1,6 +1,13 @@
 ### Liferay conf
 * [Portal Context](http://www.liferay.com/es/documentation/liferay-portal/6.1/user-guide/-/ai/portal-context)
 
+### Virtual host apache configuration
+In apache conf:
+
+      ProxyPass / http://localhost:8080/
+
+In Site Settings --> Site URL --> Public Pages set the name of the host
+
 ### Portlet Conf
 * [Liferay Configuration Mode](http://skzine.net/info/index.php?option=com_content&view=article&id=70:liferay-configuration-mode&catid=65:liferay-portlet-development&Itemid=41)
 * [Add Config Page to Plugin Portlet](http://www.liferay.com/community/wiki/-/wiki/Main/Add+Config+Page+to+Plugin+Portlet)
