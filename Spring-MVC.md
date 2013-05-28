@@ -18,18 +18,18 @@ URL definition:
 
 ### Errors
 
-Defining for 404 error (web.xml):
-
-	<error-page>
-		<error-code>404</error-code>
-		<location>/WEB-INF/views/404.jsp</location>
-  	</error-page>
-
 Defining for 400 error (web.xml):
 
 	<error-page>
 		<error-code>400</error-code>
 		<location>/WEB-INF/views/400.jsp</location>
+  	</error-page>
+
+Defining for 404 error (web.xml):
+
+	<error-page>
+		<error-code>404</error-code>
+		<location>/WEB-INF/views/404.jsp</location>
   	</error-page>
 
 Defining for java.lang.Exception error (web.xml):
