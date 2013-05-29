@@ -12,3 +12,6 @@ Inspired by :
 * [Using context:property-placeholder location with Spring EL](http://stackoverflow.com/questions/6900259/using-contextproperty-placeholder-location-with-spring-el)
 * [Is there a built-in Spring environment variable for the web context root?](http://stackoverflow.com/questions/6931585/is-there-a-built-in-spring-environment-variable-for-the-web-context-root)
 * [Elegant ways to separate configuration from WAR in Tomcat](http://stackoverflow.com/questions/1719857/elegant-ways-to-separate-configuration-from-war-in-tomcat)
+
+### Using resources
+* [Spring Resource Loader With GetResource() Example](http://www.mkyong.com/spring/spring-resource-loader-with-getresource-example/)
