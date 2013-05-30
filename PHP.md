@@ -1,10 +1,10 @@
 # Samples
 
 Show file as is
-     <?php
-        $vfile = "https://github.com/coronadoland/coronadoland.github.io/wiki/PHP";
-        readfile($vfile);
-     ?>
+       <?php
+          $vfile = "https://github.com/coronadoland/coronadoland.github.io/wiki/PHP";
+          readfile($vfile);
+       ?>
 
 ### References
 * [php Markdown](http://michelf.ca/projects/php-markdown/)
