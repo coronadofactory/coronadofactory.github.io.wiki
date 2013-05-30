@@ -1,6 +1,7 @@
 # Samples
 
 Show file as is
+
        <?php
           $vfile = "https://github.com/coronadoland/coronadoland.github.io/wiki/PHP";
           readfile($vfile);
