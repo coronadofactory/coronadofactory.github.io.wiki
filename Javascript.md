@@ -3,4 +3,8 @@
        Hola mundo
      </div>
 
-           <script>document.write('javascript:'+encodeURIComponent("void((function(d{d.getElementById('hola').style.display = 'block';})(document))"));</script>
+     <script>
+       var p = 'javascript:';
+       var c = "void((function(d{d.getElementById('hola').style.display = 'block';})(document))";
+       document.write(p+encodeURIComponent(c));
+     </script>
