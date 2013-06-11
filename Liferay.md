@@ -1,6 +1,3 @@
-### Liferay conf
-* [Portal Context](http://www.liferay.com/es/documentation/liferay-portal/6.1/user-guide/-/ai/portal-context)
-
 ### Virtual host apache configuration
 In apache conf:
 
