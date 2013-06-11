@@ -8,5 +8,5 @@
       var c = "void((function(d){d.getElementById('hola').style.display = 'block';})(document))";
       var h = p+encodeURIComponent(c);
    
-      document.write('Drop to your browser bar:  <a href="' + h + '">Say me hello</a>');
+      document.write('Drop to your browser bar:  <a href="' + h + '">Say me!</a>');
     </script>
