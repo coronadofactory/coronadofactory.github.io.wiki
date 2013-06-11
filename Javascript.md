@@ -1,4 +1,4 @@
-### Create Javascript browser buttons
+### Create Javascript browser button
     <div id="hola" style="display:none">
       Hola mundo
     </div>
