@@ -1,10 +1,10 @@
 ### Create Javascript browser buttons
-     <div id="hola" style="display:none">
-       Hola mundo
-     </div>
+    <div id="hola" style="display:none">
+      Hola mundo
+    </div>
 
-     <script>
+    <script>
        var p = 'javascript:';
-       var c = "void((function(d{d.getElementById('hola').style.display = 'block';})(document))";
+       var c = "void((function(d){d.getElementById('hola').style.display = 'block';})(document))";
        document.write(p+encodeURIComponent(c));
-     </script>
+    </script>
