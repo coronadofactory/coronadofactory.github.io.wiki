@@ -5,6 +5,24 @@ In apache conf:
 
 In Site Settings --> Site URL --> Public Pages set the name of the host
 
+### Interesting variables in Velocity
+
+      <table>
+		
+      #foreach( $header in $request.HeaderNames )
+        <tr><td>$header:</td><td>$request.getHeader($header)</td></tr>
+      #end
+      <tr><td>liferay_toggle_controls</td><td>$liferay_toggle_controls</td></tr>
+      <tr><td>liferay_dockbar_pinned</td><td>$liferay_dockbar_pinned</td></tr>
+      <tr><td>home_url</td><td>$home_url</td></tr>
+      <tr><td>language_id</td><td>$language_id</td></tr>
+      <tr><td>w3c_language_id</td><td>$w3c_language_id</td></tr>
+      <tr><td>user_login_ip</td><td>$user_login_ip</td></tr>
+      <tr><td>is_signed_in</td><td>$is_signed_in</td></tr>
+      <tr><td>the_year</td><td>$the_year</td></tr>
+
+      </table>
+	
 ### Portlet Conf
 * [Liferay Configuration Mode](http://skzine.net/info/index.php?option=com_content&view=article&id=70:liferay-configuration-mode&catid=65:liferay-portlet-development&Itemid=41)
 * [Add Config Page to Plugin Portlet](http://www.liferay.com/community/wiki/-/wiki/Main/Add+Config+Page+to+Plugin+Portlet)
