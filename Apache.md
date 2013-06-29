@@ -15,3 +15,6 @@
 
 ### Balancing
 * [Tomcat secure sessions with AJP and HTTP protocols using Apache proxy balancer](http://www.samuliheljo.com/blog/tomcat-secure-sessions-with-ajp-and-http-protocols-using-apache-proxy-balancer/)
+
+### Security
+* [Mod Security](http://www.modsecurity.org)
