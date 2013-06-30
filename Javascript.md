@@ -19,4 +19,3 @@
 ### Libraries
 * [Garlic.js](http://garlicjs.org)
 * [YUI Compressor](http://yui.github.io/yuicompressor/)
-* []()
