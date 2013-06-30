@@ -1,1 +1,2 @@
 * [List of All Countries in All Languages and All Data Formats](http://dev.umpirsky.com/list-of-all-countries-in-all-languages-and-all-data-formats/)
+* [Epublib – a java epub library](http://www.siegmann.nl/epublib)
