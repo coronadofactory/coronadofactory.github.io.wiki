@@ -5,4 +5,4 @@
 * Modify the following dir
 
         cd sugardir
-        sudo chown -R php_user:php_group custom cache modules upload Config.php Config_override.php
+        sudo chown -R php_user:php_group custom cache modules upload Config.php Config_override.php sugarcrm.log
