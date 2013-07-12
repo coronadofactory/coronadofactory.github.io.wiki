@@ -40,3 +40,8 @@ When user like command the option to use is:
 
      select * from customers
       where city convert('%" + field + "%' using utf8);
+
+# Exporting without data
+Let me use `user` as user name, `dbname` as database name and `schema` as schema name to export.
+
+     mysqldump -u user -p --no-data dbname > schema.sql
