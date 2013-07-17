@@ -53,4 +53,4 @@ Execute the command to see the process running.
 
 Execute the command to stop de process where `id` is the process number (column Id), 
 
-     show id;
+     kill id;
