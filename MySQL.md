@@ -45,3 +45,12 @@ When user like command the option to use is:
 Let me use `user` as user name, `dbname` as database name and `schema` as schema name to export.
 
      mysqldump -u user -p --no-data dbname > schema.sql
+
+# Unlock tables
+Execute the command to see the process running.
+
+     show processlist;
+
+Execute the command to stop de process where `id` is the process number (column Id), 
+
+     show id;
