@@ -1,7 +1,8 @@
 ### Instalation
 
 Un zip software in directory. (Includes subfolder in package)
-      unzip liferary.....zip
+
+      unzip liferay.....zip
 
 ### Virtual host apache configuration
 In apache conf:
