@@ -26,6 +26,12 @@ Let me use the following names:
 # Using russian language
 
 To manage russian characters the better option is user UTF-8.
+## String connection
+Let me use the following names: `machine` as machine name and `instance` as database instance, 
+
+     jdbc:mysql://machine/instance?useUnicode=true&characterEncoding=UTF-8
+
+
 ## To convert column
 Let me use the following names: `customers` as table name and `city` as column name, 
 
