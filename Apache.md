@@ -9,6 +9,8 @@
 * [htaccess Cheatsheet](http://www.thejackol.com/htaccess-cheatsheet/)
 * [Apache Authentication in htaccess](http://www.askapache.com/htaccess/apache-authentication-in-htaccess.html)
 * [Apache Module mod_authz_host](http://httpd.apache.org/docs/2.2/mod/mod_authz_host.html)
+* [Stupid htaccess Tricks](http://perishablepress.com/stupid-htaccess-tricks/)
+* [URL Rewriting for Beginners](http://www.addedbytes.com/articles/for-beginners/url-rewriting-for-beginners/)
 
 ### Authentication
 * [Apache2 Basic Authentication](http://doc.norang.ca/apache-basic-auth.html)
