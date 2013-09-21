@@ -2,6 +2,7 @@
 
 * [HTML5 Wallpapers](http://html5-showcase.com/html5-wallpaper/)
 * [HyperText Markup Language 5 Cheatsheat #infographic](http://hosting.ber-art.nl/html5-cheatsheat/)
+* [An Introduction to HTML5 Application Building Features](http://www.inserthtml.com/2012/07/html5-app/#)
 
 ### Support Spanish character
 Just include the following meta in the `<header>` section:
