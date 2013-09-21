@@ -60,3 +60,9 @@ Execute the command to see the process running.
 Execute the command to stop de process where `id` is the process number (column Id), 
 
      kill id;
+
+
+# Security
+
+* [MySQL Security Best Practices](http://www.greensql.com/content/mysql-security-best-practices-hardening-mysql-tips)
+* [Using SSL Connections](http://dev.mysql.com/doc/refman/5.0/en/using-ssl-connections.html)
