@@ -13,5 +13,14 @@
 * [Being RESTful with SugarCRM](http://www.ibm.com/developerworks/library/x-sugarcrmrest/)
 * [Learning and Presenting the REST API at SugarCon 2011](Learning and Presenting the REST API at SugarCon 2011)(http://asakusuma.com/blog/sugarcrm/learning-and-presenting-the-rest-api-at-sugarcon-2011/)
 
+### Developer
+* [Make json output look nicer for command line testing with jq](http://developers.sugarcrm.com/wordpress/2013/09/20/make-json-output-look-nicer-for-command-line-testing-with-jq/)
+* [Check out the first API wrapper class for the Sugar 7 RESTful API](http://developers.sugarcrm.com/wordpress/2013/09/13/check-out-the-first-api-wrapper-class-for-the-sugar-7-restful-api/)
+* [Adding javascript files to Edit and Detail Views](http://developers.sugarcrm.com/wordpress/2013/09/06/adding-javascript-files-to-edit-and-detail-views/)
+* [SugarCRM custom form validation with UnderscoreJS](http://developers.sugarcrm.com/wordpress/2013/08/19/sugarcrm-custom-form-validation-with-underscorejs/)
+* [Adding a Twitter Widget to SugarCRM](http://developers.sugarcrm.com/wordpress/2013/03/20/adding-a-twitter-widget-to-sugarcrm/)
+* [SugarCRM: Create a custom javascript validation before saving in Edit view](http://developers.sugarcrm.com/wordpress/2013/04/04/sugarcrm-create-a-custom-javascript-validation-before-saving-in-edit-view/)
+
+
 ### Tutorials
 * [Using the SugarCRM REST API](http://www.slideshare.net/asakusuma/using-the-sugarcrm-rest-api)
