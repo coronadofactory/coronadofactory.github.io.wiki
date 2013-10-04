@@ -1,4 +1,8 @@
+### Manuals
+* [Developing Backbone.js Applications](http://addyosmani.github.io/backbone-fundamentals/)
+
 ### References
+* [Backbonification: migrating a large JavaScript project from DOM spaghetti to Backbone.js](http://www.ofbrooklyn.com)
 * [Using Underscore.js Templates To Render HTML Partials](http://www.bennadel.com/blog/2411-Using-Underscore-js-Templates-To-Render-HTML-Partials.htm)
 * [Load templates on the fly](https://github.com/ccoenraets/backbone-jax-cellar/blob/master/WebContent/js/main.js)
 
