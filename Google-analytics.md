@@ -1,0 +1,1 @@
+* [Event Tracking - Web Tracking (analytics.js)](https://developers.google.com/analytics/devguides/collection/analyticsjs/events)
