@@ -9,7 +9,7 @@
 
 ### References
 * [Installation and Setup](http://support.sugarcrm.com/01_Get_Started/02_Administrators/02_Community_Edition/01_Installation_and_Setup)
-* [Sugar DeveloperZone - SugarCRM Developer Documentation, Sugar Documentation](http://developers.sugarcrm.com/docs/OS/5.5/-docs-Developer_Guides-Sugar_Developer_Guide_5.5-Chapter%202%20Application%20Framework.html#9000209)
+* [Sugar DeveloperZone - Web Services (REST)](http://developers.sugarcrm.com/docs/OS/5.5/-docs-Developer_Guides-Sugar_Developer_Guide_5.5-Chapter%202%20Application%20Framework.html#9000209)
 
 
 ### Tutorials
