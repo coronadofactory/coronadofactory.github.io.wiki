@@ -9,6 +9,8 @@
 * Read guide: [Installation and Setup](http://support.sugarcrm.com/01_Get_Started/02_Administrators/02_Community_Edition/01_Installation_and_Setup)
 
 ### Documentation
+* [User Guides](http://support.sugarcrm.com/02_Documentation/01_Sugar_Editions/05_Sugar_Community_Edition)
+* [Sugar Developer Guide 6.5](http://support.sugarcrm.com/02_Documentation/04_Sugar_Developer/Sugar_Developer_Guide_6.5)
 * [SchemaSpy Analysis of ss6513ce](http://apidocs.sugarcrm.com/schema/6.5.14/ce/)
 
 
