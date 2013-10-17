@@ -8,6 +8,7 @@
 ### Tutorials
 * [Single-Page CRUD Application with Backbone.js and Twitter Bootstrap] (http://coenraets.org/blog/2012/05/single-page-crud-application-with-backbone-js-and-twitter-bootstrap/)
 * [Backbone.js Tutorial: Creating Lists](http://dailyjs.com/2013/01/03/backbone-tutorial-6/)
+* [Your First Backbone.js App – Service Chooser](http://tutorialzine.com/2013/04/services-chooser-backbone-js/)
 
 ### Manuals
 * [Developing Backbone.js Applications](http://addyosmani.github.io/backbone-fundamentals/)
