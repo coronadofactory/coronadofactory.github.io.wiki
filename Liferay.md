@@ -31,7 +31,12 @@ In Site Settings --> Site URL --> Public Pages set the name of the host
 	
 ### Interesting variables in Portlet
 
-      // Theme name
+     // Portlet id
+     ThemeDisplay themeDisplay= (ThemeDisplay)request.getAttribute(WebKeys.THEME_DISPLAY);
+     PortletDisplay portletDisplay= themeDisplay.getPortletDisplay();
+     System.out.println("portletDisplay.getId():"+portletDisplay.getId());
+
+     // Theme name
      ThemeDisplay themeDisplay= (ThemeDisplay)request.getAttribute(WebKeys.THEME_DISPLAY);
      System.out.println("themeDisplay.getThemeId():"+themeDisplay.getThemeId());
 
