@@ -41,8 +41,9 @@ In Site Settings --> Site URL --> Public Pages set the name of the host
      System.out.println("themeDisplay.getThemeId():"+themeDisplay.getThemeId());
 
       // Layout name
-     ThemeDisplay themeDisplay= (ThemeDisplay)request.getAttribute(WebKeys.THEME_DISPLAY);
-     System.out.println("themeDisplay.getLayout().getName():"+themeDisplay.getLayout().getName());	
+     Layout layout = (Layout)request.getAttribute(WebKeys.LAYOUT);
+     LayoutTypePortlet layoutType = (LayoutTypePortlet)layout.getLayoutType();
+     System.out.println("layoutType.getLayoutTemplateId():"+layoutType.getLayoutTemplateId());	
   
 ### Portlet Conf
 * [Liferay Configuration Mode](http://skzine.net/info/index.php?option=com_content&view=article&id=70:liferay-configuration-mode&catid=65:liferay-portlet-development&Itemid=41)
