@@ -11,6 +11,16 @@ In apache conf:
 
 In Site Settings --> Site URL --> Public Pages set the name of the host
 
+### Virtual host apache configuration
+In apache conf:
+
+      ProxyPass / http://localhost:8080/
+
+In Site Settings --> Site URL --> Public Pages set the name of the host
+
+     # For refresh layouts without portlets
+     browser.cache.disabled=true
+
 ### Interesting variables in Velocity
 
       <table>
