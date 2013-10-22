@@ -64,7 +64,6 @@ Execute the command to stop de process where `id` is the process number (column 
 # Installation
 
 * [Why jdbc driver must been put in TOMCAT_HOME/lib folder?](http://stackoverflow.com/questions/6981564/why-jdbc-driver-must-been-put-in-tomcat-home-lib-folder)
-* [Why jdbc driver must been put in TOMCAT_HOME/lib folder?](http://stackoverflow.com/questions/6981564/why-jdbc-driver-must-been-put-in-tomcat-home-lib-folder)
 
 # Security
 
