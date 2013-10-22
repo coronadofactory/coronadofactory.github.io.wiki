@@ -16,7 +16,7 @@ In apache conf:
 
       ProxyPass / http://localhost:8080/
 
-In Site Settings --> Site URL --> Public Pages set the name of the host
+portal-ext.properties
 
      # For refresh layouts without portlets
      browser.cache.disabled=true
