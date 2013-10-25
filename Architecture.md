@@ -1,2 +1,0 @@
-* [Should Software Architects Write Code?](http://randomactsofarchitecture.com/2012/11/20/should-software-architects-write-code/?goback=.gde_1523_member_188454845)
-* [Design Principles](https://www.gov.uk/designprinciples)
