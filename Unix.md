@@ -1,2 +1,2 @@
 * [Awk by example, Part 1](http://www.ibm.com/developerworks/linux/library/l-awk1)
-* [Strong to stop process](http://oracleflash.com/20/How-to-kill-all-processes-with-one-command-in-Linux.html)
+* [Script to stop process](http://oracleflash.com/20/How-to-kill-all-processes-with-one-command-in-Linux.html)
