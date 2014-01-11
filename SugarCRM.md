@@ -30,6 +30,8 @@
 * [Adding javascript files to Edit and Detail Views](http://developers.sugarcrm.com/wordpress/2013/09/06/adding-javascript-files-to-edit-and-detail-views/)
 * [SugarCRM custom form validation with UnderscoreJS](http://developers.sugarcrm.com/wordpress/2013/08/19/sugarcrm-custom-form-validation-with-underscorejs/)
 * [SugarCRM: Create a custom javascript validation before saving in Edit view](http://developers.sugarcrm.com/wordpress/2013/04/04/sugarcrm-create-a-custom-javascript-validation-before-saving-in-edit-view/)
+* [SugarCRM REST API example with javascript](http://developer.sugarcrm.com/2013/05/08/sugarcrm-rest-api-example-with-javascript/)
+
 
 ### Social
 * [Adding a Twitter Widget to SugarCRM](http://developers.sugarcrm.com/wordpress/2013/03/20/adding-a-twitter-widget-to-sugarcrm/)
