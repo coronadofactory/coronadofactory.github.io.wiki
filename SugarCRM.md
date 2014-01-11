@@ -38,3 +38,6 @@
 
 ### Tutorials
 * [Using the SugarCRM REST API](http://www.slideshare.net/asakusuma/using-the-sugarcrm-rest-api)
+
+### Views
+* [Manipulating Buttons on Layouts](http://support.sugarcrm.com/02_Documentation/04_Sugar_Developer/Sugar_Developer_Guide_6.7/03_Module_Framework/02_Metadata/Examples/Manipulating_Buttons_on_Layouts)
