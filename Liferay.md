@@ -57,8 +57,12 @@ In Site Settings --> Site URL --> Public Pages set the name of the host
 * [Liferay Configuration Mode](http://skzine.net/info/index.php?option=com_content&view=article&id=70:liferay-configuration-mode&catid=65:liferay-portlet-development&Itemid=41)
 * [Add Config Page to Plugin Portlet](http://www.liferay.com/community/wiki/-/wiki/Main/Add+Config+Page+to+Plugin+Portlet)
 
+### Theme API
+* [Html Util class](http://docs.liferay.com/portal/6.1/javadocs/com/liferay/portal/kernel/util/HtmlUtil.html)
+* [Http Util class](http://docs.liferay.com/portal/6.1/javadocs/com/liferay/portal/kernel/util/HttpUtil.html)
+
 ### Portlet API
-* [Liferay developer guide](http://docs.liferay.com/portal/6.0/official/liferay-developer-guide-6.0.pdf)
+* [Liferay developer guide](http://docs.liferay.com/portal/6.1/official/liferay-developer-guide-6.0.pdf)
 * [Liferay portlet development](http://liferay-book.googlecode.com/files/liferay-portlet-development.pdf)
 * [Portal Util class](http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/util/PortalUtil.html)
 
