@@ -50,7 +50,7 @@ When user like command the option to use is:
 # Exporting without data
 Let me use `user` as user name, `dbname` as database name and `schema` as schema name to export.
 
-     mysqldump -u user -p --no-data dbname > schema.sql
+     mysqldump -u user -p --no-data --lock-tables=false dbname | sed 's/ AUTO_INCREMENT=[0-9]*\b//' > schema.sql
 
 # Unlock tables
 Execute the command to see the process running.
