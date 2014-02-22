@@ -2,6 +2,7 @@
 * [Cómo verificar su configuración del seguimiento web](https://support.google.com/analytics/answer/1008083)
 * [Event Tracking - Web Tracking (analytics.js)](https://developers.google.com/analytics/devguides/collection/analyticsjs/events)
 * [Creador de URL para campañas](https://support.google.com/analytics/answer/1033867?hl=es)
+* [Advanced Configuration - Web Tracking (analytics.js)](https://developers.google.com/analytics/devguides/collection/analyticsjs/advanced?hl=es)
 
 ### Google+ API
 * [Google+ API](https://developers.google.com/+/api/)
