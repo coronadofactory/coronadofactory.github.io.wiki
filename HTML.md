@@ -8,3 +8,14 @@
 Just include the following meta in the `<header>` section:
 
      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+### Images
+To avoid image not found:
+
+    <img src="..." onError='OnErrorImage(this);'>
+
+    function OnErrorImage(img){
+        img = "http://image to set when error";
+        img = ""; 
+        return true; 
+     }
