@@ -15,7 +15,7 @@ To avoid image not found:
     <img src="..." onError="OnErrorImage(this);">
 
     function OnErrorImage(img){
-        img = "http://image to set when error";
-        img = ""; 
+        img.src     = "http://image to set when error";
+        img.onerror = ""; 
         return true; 
      }
