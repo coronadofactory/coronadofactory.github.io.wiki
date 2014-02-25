@@ -12,7 +12,7 @@ Just include the following meta in the `<header>` section:
 ### Images
 To avoid image not found:
 
-    <img src="..." onError='OnErrorImage(this);'>
+    <img src="..." onError="OnErrorImage(this);">
 
     function OnErrorImage(img){
         img = "http://image to set when error";
