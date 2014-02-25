@@ -6,3 +6,4 @@
 
 ### Google+ API
 * [Google+ API](https://developers.google.com/+/api/)
+* [Share](https://developers.google.com/+/web/share/)
