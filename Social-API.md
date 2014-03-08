@@ -15,6 +15,7 @@
 * [Share button](https://developer.linkedin.com/plugins/share-plugin-generator)
 * [Member profile](https://developer.linkedin.com/documents/creating-member-profile-plugin)
 * [Share and Social Stream](https://developer.linkedin.com/documents/share-and-social-stream)
+* [App list](https://www.linkedin.com/secure/developer)
 
 ### Pinterest API
 * [Pinterest for Business](http://business.pinterest.com)
