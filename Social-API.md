@@ -12,7 +12,7 @@
 * [Share](https://developers.google.com/+/web/share/)
 
 ### Linkedin API
-* [Share](https://developer.linkedin.com/plugins/share-plugin-generator)
+* [Share button](https://developer.linkedin.com/plugins/share-plugin-generator)
 * [Member profile](https://developer.linkedin.com/documents/creating-member-profile-plugin)
 
 ### Pinterest API
