@@ -13,6 +13,7 @@
 
 ### Linkedin API
 * [Share](https://developer.linkedin.com/plugins/share-plugin-generator)
+* [Member profile](https://developer.linkedin.com/documents/creating-member-profile-plugin)
 
 ### Pinterest API
 * [Pinterest for Business](http://business.pinterest.com)
