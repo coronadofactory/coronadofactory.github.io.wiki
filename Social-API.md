@@ -22,3 +22,6 @@
 
 ### Twitter API
 * [Share](https://dev.twitter.com/docs/tweet-button)
+
+### Common
+* [Opengraph protocol](http://ogp.me)
