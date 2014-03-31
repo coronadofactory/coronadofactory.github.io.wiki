@@ -11,7 +11,7 @@
 
 ## Workarounds
 
-* Include scroll in dropdown
+* Include scroll in drop down menu
 
 Create css
 
