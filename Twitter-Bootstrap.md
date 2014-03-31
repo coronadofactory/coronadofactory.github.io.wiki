@@ -13,11 +13,15 @@
 
 * Include scroll in dropdown
 
+Create css
         .scrollable-menu {
               height: auto;
               max-height: 200px;
               overflow-x: hidden;
         }
 
+Add class
+
+        <ul class="dropdown-menu scrollable-menu" role="menu">
 
 Based in [Stack overflow proposal](http://stackoverflow.com/questions/19227496/scrollable-menu-with-bootstrap-3-menu-expanding-its-container-when-it-should-n)
