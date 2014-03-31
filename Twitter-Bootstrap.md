@@ -10,3 +10,14 @@
 
 
 ## Workarounds
+
+* Include scroll in dropdown
+
+        .scrollable-menu {
+              height: auto;
+              max-height: 200px;
+              overflow-x: hidden;
+        }
+
+
+Based in [Statch overflow proposal](http://stackoverflow.com/questions/19227496/scrollable-menu-with-bootstrap-3-menu-expanding-its-container-when-it-should-n)
