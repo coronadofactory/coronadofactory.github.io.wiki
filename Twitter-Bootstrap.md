@@ -20,4 +20,4 @@
         }
 
 
-Based in [Statch overflow proposal](http://stackoverflow.com/questions/19227496/scrollable-menu-with-bootstrap-3-menu-expanding-its-container-when-it-should-n)
+Based in [Stack overflow proposal](http://stackoverflow.com/questions/19227496/scrollable-menu-with-bootstrap-3-menu-expanding-its-container-when-it-should-n)
