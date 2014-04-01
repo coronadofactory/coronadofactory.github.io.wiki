@@ -54,6 +54,12 @@ In Site Settings --> Site URL --> Public Pages set the name of the host
      System.out.println(PortalUtil.getHttpServletRequest(request).getLocale().getLanguage());
 
 
+### Behaviour depending on host
+
+    #set( $header = "x-forwarded-host" )
+    #set( $host = $request.getHeader($header) )			
+
+
 ### Create meta tags
 
      #set( $description = $request.getAttribute("description") )			
