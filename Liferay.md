@@ -62,8 +62,8 @@ In Site Settings --> Site URL --> Public Pages set the name of the host
 
 ### Create meta tags
 
-     #set( $description = $request.getAttribute("description") )			
-     #set( $keywords = $request.getAttribute("keywords") )			
+     #set( $description = $layout.getDescription($language_id,true) )			
+     #set( $keywords = $layout.getKeywords($language_id,true) )			
 
      <META name="Description" content="$description">
      <META name="Keywords" content="$keywords">
