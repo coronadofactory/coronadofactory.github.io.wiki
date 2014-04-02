@@ -28,3 +28,7 @@
 * Install undescore
 
            ./npm install underscore
+
+* Working with underscore
+
+           _ = require("underscore")
