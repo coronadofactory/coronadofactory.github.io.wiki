@@ -22,6 +22,7 @@
 ### Undescore in batch mode
 * Install node js
 * Create module variable 
+
            export NODE_PATH=....../node_modules
 
 * Install undescore
