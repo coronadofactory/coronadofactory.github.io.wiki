@@ -18,3 +18,10 @@
 
 ### Patterns
 * [Backbone patters](http://ricostacruz.com/backbone-patterns/)
+
+### Undescore in batch mode
+* Install node js
+* Create module variable 
+export NODE_PATH=....../node_modules
+
+* Install undescore
