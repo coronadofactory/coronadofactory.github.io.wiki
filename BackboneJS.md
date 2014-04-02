@@ -26,3 +26,5 @@
            export NODE_PATH=....../node_modules
 
 * Install undescore
+
+           ./npm install underscore
