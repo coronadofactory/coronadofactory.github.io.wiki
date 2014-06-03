@@ -1,1 +1,1 @@
-This is library reference for factory projects. I hope be useful for you
+This is library reference for my factory projects. I hope be useful for you
