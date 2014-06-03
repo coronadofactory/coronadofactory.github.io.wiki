@@ -5,6 +5,11 @@ For .war name:
      <context:property-placeholder properties-ref="props" />
      <util:properties id="props" location="classpath:/META-INF#{servletContext.contextPath}.properties"/>
 
+### Import file in classpath:
+
+     <beans:import resource="classpath*:/META-INF/spring/application-context.xml" />
+
+
 Inspired by :
 * [4. The IoC container](http://static.springsource.org/spring/docs/3.1.x/spring-framework-reference/html/beans.html#beans-factory-xml-import)
 * [Inject a file resource into Spring bean](http://stackoverflow.com/questions/7280115/inject-a-file-resource-into-spring-bean)
