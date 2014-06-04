@@ -1,3 +1,3 @@
-How to node
+### References
 
 * [How to node](http://howtonode.org)
