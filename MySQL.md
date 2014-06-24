@@ -52,6 +52,8 @@ Let me use `user` as user name, `dbname` as database name and `schema` as schema
 
      mysqldump -u user -p --no-data --lock-tables=false dbname | sed 's/ AUTO_INCREMENT=[0-9]*\b//' > schema.sql
 
+[Dumping and importing from/to MySQL in an UTF-8 safe way](http://makandracards.com/makandra/595-dumping-and-importing-from-to-mysql-in-an-utf-8-safe-way)
+
 # Unlock tables
 Execute the command to see the process running.
 
