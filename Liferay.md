@@ -84,11 +84,36 @@ In Site Settings --> Site URL --> Public Pages set the name of the host
 * [Liferay developer guide](http://docs.liferay.com/portal/6.1/official/liferay-developer-guide-6.0.pdf)
 * [Liferay portlet development](http://liferay-book.googlecode.com/files/liferay-portlet-development.pdf)
 * [Portal Util class](http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/util/PortalUtil.html)
+* [Understanding the Java Portlet Specification 2.0 (JSR 286)](https://portlet-container.java.net/docs/jsr286.html)
+* [Liferay Recognized as a Leader in the Magic Quadrant for Horizontal Portals](http://www.prweb.com/releases/prweb2012/liferay-gartner-mq/prweb10104052.htm)
+* [Liferay, Portlets and Ajax](http://www.excession.org.uk/blog/liferay-and-ajax.html)
+* [Basic Portlet Styling in Liferay](http://blogs.xtivia.com/home/-/blogs/basic-portlet-styling-in-lifer-1)
+* [Inter Portlet Communication ](http://www.liferay.com/es/community/wiki/-/wiki/Main/Portlet+to+Portlet+Communication)
 
 ### Portlet Sample
 * [Creating Portlets using Java Server Faces 2 and Liferay](http://www.hascode.com/2011/07/creating-portlets-with-java-server-faces-2-and-liferay/)
+* [sample-sign-in-portlet](https://github.com/liferay/liferay-plugins/tree/master/portlets/sample-sign-in-portlet)
+
 
 ### Velocity
 * [Access Objects from Velocity](http://www.liferay.com/community/wiki/-/wiki/Main/Access+Objects+from+Velocity)
 * [Custom Velocity Variables](http://www.liferay.com/community/wiki/-/wiki/Main/Custom+Velocity+Variables)
 * [VelocityStruts User Guide](http://velocity.apache.org/tools/devel/struts/userguide.html)
+* [Custom Velocity Variable in Liferay 6.1](http://www.opensourceforlife.com/2012/06/custom-velocity-variable-in-liferay-61.html)
+* [Configurable value for header-portlet-javascript in liferay](http://stackoverflow.com/questions/13181390/configurable-value-for-header-portlet-javascript-in-liferay)
+* [Create object in velocity template](http://stackoverflow.com/questions/9826547/create-object-in-velocity-template)
+
+### Installation
+* [Liferay clustering checklist](http://samuliheljo.com/blog/liferay-clustering-checklist/)
+
+### Articles
+* [Ten Reasons to Love Liferay](http://www.theserverside.com/feature/Ten-Reasons-to-Love-Liferay)
+* [Changing Liferay Password in database](http://parasjain.net/2012/06/12/changing-liferay-password-in-database/)
+* []()
+* []()
+* []()
+* []()
+
+
+
+
