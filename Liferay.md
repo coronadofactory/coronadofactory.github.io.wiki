@@ -109,11 +109,6 @@ In Site Settings --> Site URL --> Public Pages set the name of the host
 ### Articles
 * [Ten Reasons to Love Liferay](http://www.theserverside.com/feature/Ten-Reasons-to-Love-Liferay)
 * [Changing Liferay Password in database](http://parasjain.net/2012/06/12/changing-liferay-password-in-database/)
-* []()
-* []()
-* []()
-* []()
-
 
 
 
