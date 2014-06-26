@@ -1,11 +1,10 @@
-* [Bootstrap switch](http://www.larentis.eu/switch/)
-* [dynamic pagination](http://botmonster.com/jquery-bootpag)
-
 ## Forms
 * [bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker/)
 * [X-editable Demo](http://vitalets.github.io/x-editable/demo.html)
 * [jqBootstrapValidation](http://reactiveraven.github.io/jqBootstrapValidation/)
 * [Boostrap Tags](http://maxwells.github.io/bootstrap-tags.html)
+* [Bootstrap switch](http://www.larentis.eu/switch/)
+* [dynamic pagination](http://botmonster.com/jquery-bootpag)
 
 ## Buttons & Icons
 * [Shoestrap Elusive-Icons Webfont](http://shoestrap.org/downloads/elusive-icons-webfont/)
