@@ -1,1 +1,1 @@
-Sidebar
+[Visit Coronado Factory](http://coronadofactory.com)
