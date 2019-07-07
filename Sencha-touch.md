@@ -1,1 +1,1 @@
-I no long use Sencha Touch. I use Framework 7 instead
+I no longer use Sencha Touch. I use Framework 7 instead
