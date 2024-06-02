@@ -15,3 +15,7 @@ Reglas de acceso a la base de datos
 
 Envios de emails
 - [Sending Emails Using Firestore And Firebase Extensions](https://invertase.io/blog/send-email-extension)
+
+
+Snippets
+- [GitHub - firebase/snippets-web: Web snippets for firebase.google.com](https://github.com/firebase/snippets-web)
