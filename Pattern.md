@@ -25,10 +25,13 @@
 
 # UX Patterns
 - [The Ultimate Guide to UX Research | Maze](https://maze.co/guides/ux-research)
+- [10 rules for better dashboard design](https://uxplanet.org/10-rules-for-better-dashboard-design-ef68189d734c)
 
 # Tables
 - [The Ultimate Guide to Designing Data Tables](https://medium.com/design-with-figma/the-ultimate-guide-to-designing-data-tables-7db29713a85a)
 - [Design better data tables](https://medium.com/nextux/design-better-data-tables-4ecc99d23356)
+- [Modern Enterprise UI design — Part 1: Tables](https://medium.com/pulsar/modern-enterprise-ui-design-part-1-tables-ad8ee1b9feb)
+- [Enterprise UX: essential resources to design complex data tables](https://stephaniewalter.design/blog/essential-resources-design-complex-data-tables/)
 
 # Rest
 [REST API Architectural Constraints](https://www.geeksforgeeks.org/rest-api-architectural-constraints/)
