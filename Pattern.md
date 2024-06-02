@@ -9,9 +9,6 @@ Estimation
 Design pattern
 - [Decorator pattern](https://refactoring.guru/design-patterns/decorator)
 - [Gang of four, design patterns](https://www.digitalocean.com/community/tutorials/gangs-of-four-gof-design-patterns)
-- [P of EAA: Data Transfer Object](https://martinfowler.com/eaaCatalog/dataTransferObject.html)
-
-- [Catalog of Patterns of Enterprise Application Architecture | Martin Fowler](https://martinfowler.com/eaaCatalog/index.html)
 - [The Twelve-Factor App](https://12factor.net/)
 - [Successful microservices architecture with the Twelve-Factor App](https://blog.scottlogic.com/2017/07/17/successful-microservices-with-12factor-app.html)
 - [Patterns.dev - Modern Web App Design Patterns](https://www.patterns.dev/)
@@ -19,7 +16,8 @@ Design pattern
 Design Patterns Fowler
 - [Patterns of Enterprise Application Architecture | Martin Fowler](https://www.martinfowler.com/books/eaa.html) 
 - [Catalog of Patterns of Enterprise Application Architecture](https://martinfowler.com/eaaCatalog/)
-- [Patterns of Enterprise Application Architecture | Martin Fowler](evernote:///view/85213004/s485/f083755c-c2fe-c606-e1bc-b1b60ffb97fb/a6275cb5-0f97-433d-b987-5de8fae578e8/)
+- [P of EAA: Data Transfer Object](https://martinfowler.com/eaaCatalog/dataTransferObject.html)
+- [Catalog of Patterns of Enterprise Application Architecture | Martin Fowler](https://martinfowler.com/eaaCatalog/index.html)
 
 UX Patterns
 - [The Ultimate Guide to UX Research | Maze](https://maze.co/guides/ux-research)
@@ -31,13 +29,13 @@ Tables
 Rest
 [REST API Architectural Constraints](https://www.geeksforgeeks.org/rest-api-architectural-constraints/)
 
-[Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
+- [Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
 
 JSON
-[Introducing JSON](https://www.json.org/json-en.html)
+- [Introducing JSON](https://www.json.org/json-en.html)
 
 Documentación
-[Technical Documentation in Software Development: Types, Best Practices, and Tools](https://www.altexsoft.com/blog/business/technical-documentation-in-software-development-types-best-practices-and-tools/)
+- [Technical Documentation in Software Development: Types, Best Practices, and Tools](https://www.altexsoft.com/blog/business/technical-documentation-in-software-development-types-best-practices-and-tools/)
 
 
 Tipos de objetos
