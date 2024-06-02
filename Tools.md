@@ -7,6 +7,9 @@ Modelling
 Security
 - [CS253 - Web Security | Stanford Edu](https://web.stanford.edu/class/cs253/)
 
+HTML
+- [CkEditor](https://ckeditor.com/docs/ckeditor5/latest/)
+
 PHP
 - [Caching Header Best Practices](https://simonhearne.com/2022/caching-header-best-practices/)
 
