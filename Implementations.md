@@ -2,8 +2,6 @@
 
 [Model View Controller](https://martinfowler.com/eaaCatalog/modelViewController.html)
 
-[PageController](https://martinfowler.com/eaaCatalog/pageController.html)
-![](https://martinfowler.com/eaaCatalog/actionController-sketch.gif)
 
 [Pattern Application Controller | Fowler](https://martinfowler.com/eaaCatalog/applicationController.html)
 
