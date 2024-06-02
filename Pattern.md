@@ -1,3 +1,5 @@
+Technology patterns
+- [Implementing Technology | HBR](https://hbr.org/1985/11/implementing-new-technology)
 - [Why develop own software](https://hbr.org/2021/12/when-should-your-company-develop-its-own-software)
 
 Design pattern
@@ -11,8 +13,8 @@ Design pattern
 - [Successful microservices architecture with the Twelve-Factor App](https://blog.scottlogic.com/2017/07/17/successful-microservices-with-12factor-app.html)
 - [Patterns.dev - Modern Web App Design Patterns](https://www.patterns.dev/)
 
-
-- [Implementing Technology | HBR](https://hbr.org/1985/11/implementing-new-technology)
+UX Patterns
+- [The Ultimate Guide to UX Research | Maze](https://maze.co/guides/ux-research)
 
 Rest
 [REST API Architectural Constraints](https://www.geeksforgeeks.org/rest-api-architectural-constraints/)
