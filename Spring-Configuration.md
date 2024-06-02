@@ -1,3 +1,5 @@
+# Configuration
+
 ### Using files properties depending on context:
 
 For .war name:
