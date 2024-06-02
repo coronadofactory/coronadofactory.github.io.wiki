@@ -6,3 +6,6 @@
 - [Catalog of Patterns of Enterprise Application Architecture | Martin Fowler](https://martinfowler.com/eaaCatalog/index.html)
 - [The Twelve-Factor App](https://12factor.net/)
 - [Successful microservices architecture with the Twelve-Factor App](https://blog.scottlogic.com/2017/07/17/successful-microservices-with-12factor-app.html)
+
+
+- [Implementing Technology | HBR](https://hbr.org/1985/11/implementing-new-technology)
