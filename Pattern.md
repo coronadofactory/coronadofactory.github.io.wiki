@@ -2,6 +2,10 @@ Technology patterns
 - [Implementing Technology | HBR](https://hbr.org/1985/11/implementing-new-technology)
 - [Why develop own software](https://hbr.org/2021/12/when-should-your-company-develop-its-own-software)
 
+Estimation
+- [Why Devs (Should) Like Estimates](https://stackoverflow.blog/2019/10/23/why-devs-should-like-estimates/)
+- [What are story points and how do you estimate them?](https://www.atlassian.com/agile/project-management/estimation)
+
 Design pattern
 - [Decorator pattern](https://refactoring.guru/design-patterns/decorator)
 - [Gang of four, design patterns](https://www.digitalocean.com/community/tutorials/gangs-of-four-gof-design-patterns)
@@ -15,6 +19,10 @@ Design pattern
 
 UX Patterns
 - [The Ultimate Guide to UX Research | Maze](https://maze.co/guides/ux-research)
+
+Tables
+- [The Ultimate Guide to Designing Data Tables](https://medium.com/design-with-figma/the-ultimate-guide-to-designing-data-tables-7db29713a85a)
+- [Design better data tables](https://medium.com/nextux/design-better-data-tables-4ecc99d23356)
 
 Rest
 [REST API Architectural Constraints](https://www.geeksforgeeks.org/rest-api-architectural-constraints/)
