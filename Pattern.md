@@ -12,3 +12,23 @@
 
 
 - [Implementing Technology | HBR](https://hbr.org/1985/11/implementing-new-technology)
+
+Rest
+[REST API Architectural Constraints](https://www.geeksforgeeks.org/rest-api-architectural-constraints/)
+
+[Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
+
+JSON
+[Introducing JSON](https://www.json.org/json-en.html)
+
+Documentación
+[Technical Documentation in Software Development: Types, Best Practices, and Tools](https://www.altexsoft.com/blog/business/technical-documentation-in-software-development-types-best-practices-and-tools/)
+
+Patterns
+[Catalog of Patterns of Enterprise Application Architecture](https://martinfowler.com/eaaCatalog/)
+
+Tipos de objetos
+[Active Record](https://martinfowler.com/eaaCatalog/activeRecord.html) Persistencia + Lógica
+[Transaction Script](https://martinfowler.com/eaaCatalog/transactionScript.html) Un objeto que contiene los procedimientos para la una vista
+[Domain Model](https://martinfowler.com/eaaCatalog/domainModel.html) Contiene datos y lógica
+[Application Controller](https://martinfowler.com/eaaCatalog/applicationController.html) Flujo de las pantallas
