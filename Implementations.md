@@ -1,7 +1,8 @@
 # Web Controller
 
-Pattern
-- [Pattern Application Controller | Fowler](https://martinfowler.com/eaaCatalog/applicationController.html)
+[Model View Controller](https://martinfowler.com/eaaCatalog/modelViewController.html)
+
+[Pattern Application Controller | Fowler](https://martinfowler.com/eaaCatalog/applicationController.html)
 
 
 ![](https://martinfowler.com/eaaCatalog/appControllerSketch.gif)
