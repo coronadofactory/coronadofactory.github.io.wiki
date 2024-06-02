@@ -1,0 +1,3 @@
+- [https://docs.aws.amazon.com/](https://docs.aws.amazon.com/)
+- [Cómo alojar tu sitio web estático en Amazon S3 y Amazon CloudFront | Amazon Web Services](https://aws.amazon.com/es/blogs/aws-spanish/como-alojar-tu-sitio-web-estatico-en-amazon-s3-y-amazon-cloudfront/)
+- [¿Qué es Amazon S3? - Amazon Simple Storage Service](https://docs.aws.amazon.com/es_es/AmazonS3/latest/userguide/Welcome.html)
