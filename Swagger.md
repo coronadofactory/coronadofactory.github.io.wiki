@@ -20,7 +20,6 @@
 
 * Descargar Swagger UI de la [página de descarga](https://swagger.io/tools/swagger-ui/download/)
 * Crear un [Stand Alone Layout](https://github.com/swagger-api/swagger-ui/blob/master/docs/usage/installation.md)
-* Crear desde [/Volumes/j20/Lab/swagger/swagger-ui-master/dist/index.html](/Volumes/j20/Lab/swagger/swagger-ui-master/dist/index.html)
 
 [OpenAPI Specification](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.3.md)
 
