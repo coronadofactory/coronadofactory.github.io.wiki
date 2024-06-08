@@ -19,6 +19,8 @@ Javascript
 - [ECMA-404 The JSON Data Interchange Standard](https://www.json.org/json-en.html)
 - [The Modern JavaScript Tutorial](https://javascript.info/)
 
+Art boxes
+- [Command line ASCII boxes unlimited!](https://boxes.thomasjensen.com/box-designs.html)
 
 Email
 - [Inline, send and test HTML email templates | Postdrop](https://app.postdrop.io/)
