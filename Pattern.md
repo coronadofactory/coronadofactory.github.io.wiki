@@ -47,3 +47,6 @@
 
 # Documentación
 - [Technical Documentation in Software Development: Types, Best Practices, and Tools](https://www.altexsoft.com/blog/business/technical-documentation-in-software-development-types-best-practices-and-tools/)
+
+# Deployment
+- [Deploying Component Software System](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=741ff1794a420adc4c3ecfcbdc48bacf609a545a)
