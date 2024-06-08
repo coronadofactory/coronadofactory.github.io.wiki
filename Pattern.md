@@ -21,7 +21,12 @@
 - [Active Record](https://martinfowler.com/eaaCatalog/activeRecord.html) Persistencia + Lógica
 - [Transaction Script](https://martinfowler.com/eaaCatalog/transactionScript.html) Un objeto que contiene los procedimientos para la una vista
 - [Domain Model](https://martinfowler.com/eaaCatalog/domainModel.html) Contiene datos y lógica
-- [Application Controller](https://martinfowler.com/eaaCatalog/applicationController.html) Flujo de las pantallas
+- [Application Controller](https://martinfowler.com/eaaCatalog/applicationController.html) Flujo de las panta#llas
+
+
+# Front Controller
+- [Core J2EE Patterns - Data Access Objec](https://www.oracle.com/java/technologies/dataaccessobject.html)
+
 
 # UX Patterns
 - [The Ultimate Guide to UX Research | Maze](https://maze.co/guides/ux-research)
