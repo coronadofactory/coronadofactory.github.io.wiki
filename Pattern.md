@@ -1,6 +1,7 @@
 # Technology patterns
 - [Implementing Technology | HBR](https://hbr.org/1985/11/implementing-new-technology)
 - [Why develop own software](https://hbr.org/2021/12/when-should-your-company-develop-its-own-software)
+- [Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
 
 # Estimation
 - [Why Devs (Should) Like Estimates](https://stackoverflow.blog/2019/10/23/why-devs-should-like-estimates/)
@@ -39,9 +40,7 @@
 - [Enterprise UX: essential resources to design complex data tables](https://stephaniewalter.design/blog/essential-resources-design-complex-data-tables/)
 
 # Rest
-[REST API Architectural Constraints](https://www.geeksforgeeks.org/rest-api-architectural-constraints/)
-
-- [Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
+- [REST API Architectural Constraints](https://www.geeksforgeeks.org/rest-api-architectural-constraints/)
 
 # JSON
 - [Introducing JSON](https://www.json.org/json-en.html)
