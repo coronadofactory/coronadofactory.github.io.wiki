@@ -4,6 +4,10 @@
 * [Script to stop process](http://oracleflash.com/20/How-to-kill-all-processes-with-one-command-in-Linux.html)
 * [Trap Errors, Exit Codes and Line Numbers within a](http://phaq.phunsites.net/2010/11/22/trap-errors-exit-codes-and-line-numbers-within-a-bash-script/)
  
+Clean file
+
+
+      truncate -s 0 /logs/mysql/slowqueries.log
 
 To search big files
 
