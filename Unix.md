@@ -7,7 +7,7 @@
 Clean file
 
 
-      truncate -s 0 /logs/mysql/slowqueries.log
+      truncate -s 0 /logs/file.log
 
 To search big files
 
