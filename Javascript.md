@@ -15,7 +15,7 @@
 
 * [Classical Inheritance in JavaScript](http://javascript.crockford.com/inheritance.html)
 * [Object-orientation and inheritance in JavaScript: a comprehensive explanation](http://manuel.kiessling.net/2012/03/23/object-orientation-and-inheritance-in-javascript-a-comprehensive-explanation/)
-*`[JS CheatSheet](https://htmlcheatsheet.com/js/) 
+* [JS CheatSheet](https://htmlcheatsheet.com/js/)
 
 ### Libraries
 * [Garlic.js](http://garlicjs.org)
