@@ -3,6 +3,10 @@
 - [Why develop own software](https://hbr.org/2021/12/when-should-your-company-develop-its-own-software)
 - [Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
 
+# Project management
+- [Project Management Documents](https://ucube.biz/management/pmp-templates)
+- [AI Based PMO Dashboard | Project Management Software](https://pmaspire.com/pmaspire-baseline-an-ai-based-pmo-dashboard-for-smooth-project-completion/)
+
 # Estimation
 - [Why Devs (Should) Like Estimates](https://stackoverflow.blog/2019/10/23/why-devs-should-like-estimates/)
 - [What are story points and how do you estimate them?](https://www.atlassian.com/agile/project-management/estimation)
