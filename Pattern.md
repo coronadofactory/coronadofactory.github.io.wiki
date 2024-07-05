@@ -25,9 +25,9 @@
 - [Application Controller](https://martinfowler.com/eaaCatalog/applicationController.html) Flujo de las panta#llas
 
 
-# Front Controller
+# Front End
 - [Core J2EE Patterns - Data Access Object](https://www.oracle.com/java/technologies/dataaccessobject.html)
-
+- [The Front End Developer/Engineer Handbook 2024](https://frontendmasters.com/guides/front-end-handbook/2024/)
 
 # UX Patterns
 - [The Ultimate Guide to UX Research | Maze](https://maze.co/guides/ux-research)
