@@ -32,6 +32,18 @@
 # Front End
 - [Core J2EE Patterns - Data Access Object](https://www.oracle.com/java/technologies/dataaccessobject.html)
 - [The Front End Developer/Engineer Handbook 2024](https://frontendmasters.com/guides/front-end-handbook/2024/)
+- [Model View Controller | Fowler](https://martinfowler.com/eaaCatalog/modelViewController.html)
+- [Front Controller | Fowler](https://martinfowler.com/eaaCatalog/frontController.html)
+- [Pattern Application Controller | Fowler](https://martinfowler.com/eaaCatalog/applicationController.html)
+
+![](https://martinfowler.com/eaaCatalog/mvc-sketch.gif)
+
+
+![](https://martinfowler.com/eaaCatalog/frontController-sketch.gif)
+
+
+![](https://martinfowler.com/eaaCatalog/appControllerSketch.gif)
+
 
 # UX Patterns
 - [The Ultimate Guide to UX Research | Maze](https://maze.co/guides/ux-research)
