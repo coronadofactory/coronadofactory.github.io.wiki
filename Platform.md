@@ -9,7 +9,7 @@
 
 ## package.json
 
-  "scripts": {
-    "start": "webpack serve --open",
-    "build": "webpack"
-  },
+      "scripts": {
+        "start": "webpack serve --open",
+        "build": "webpack"
+      },
