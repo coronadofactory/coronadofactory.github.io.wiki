@@ -2,5 +2,5 @@
 
 ## Install
 
-   npm init -y
-   npm install webpack --save-dev
+      npm init -y
+      npm install webpack --save-dev
