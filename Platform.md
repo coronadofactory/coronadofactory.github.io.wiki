@@ -13,3 +13,7 @@
         "start": "webpack serve --open",
         "build": "webpack"
       },
+
+## References Webpach
+
+* [DevServer](https://webpack.js.org/configuration/dev-server/)
