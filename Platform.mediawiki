@@ -1,5 +1,5 @@
 # Webpack
 
 ## Install
-npm init -y
-npm install webpack`ff` --save-dev
+   npm init -y
+   npm install webpack --save-dev
