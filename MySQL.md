@@ -23,7 +23,7 @@ Let me use the following names:
      grant all privileges on mydata.* to joe@'%';
      flush privileges;
 
-# Using russian language
+# Using non english language
 
 To manage russian characters the better option is user UTF-8.
 ## String connection
