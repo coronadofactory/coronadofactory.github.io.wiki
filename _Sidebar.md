@@ -1,1 +1,1 @@
-[Visit Coronado Factory](http://coronadofactory.com)
+[Visit Coronado Factory](https://coronadofactory.github.com)
