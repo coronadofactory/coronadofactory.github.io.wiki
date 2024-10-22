@@ -74,3 +74,18 @@ Defining for java.lang.Exception error (web.xml):
 * [16. Web MVC framework](http://static.springsource.org/spring/docs/3.1.0.RELEASE/spring-framework-reference/html/mvc.html)
 * [17. View technologies](http://static.springsource.org/spring/docs/3.1.0.RELEASE/spring-framework-reference/html/view.html)
 * [Spring MVC Exception Handling Example](http://www.mkyong.com/spring-mvc/spring-mvc-exception-handling-example/)
+
+
+# Create project MVC
+
+![](https://github.com/coronadofactory/coronadofactory.github.io/blob/master/img/spring/sts4-mvc-create1.png)
+![](https://github.com/coronadofactory/coronadofactory.github.io/blob/master/img/spring/sts4-mvc-create2.png)
+![](https://github.com/coronadofactory/coronadofactory.github.io/blob/master/img/spring/sts4-mvc-create3.png)
+![](https://github.com/coronadofactory/coronadofactory.github.io/blob/master/img/spring/sts4-mvc-create4.png)
+![](https://github.com/coronadofactory/coronadofactory.github.io/blob/master/img/spring/sts4-mvc-create5.png)
+![](https://github.com/coronadofactory/coronadofactory.github.io/blob/master/img/spring/sts4-mvc-create6.png)
+
+# Create Tomcat
+![](https://github.com/coronadofactory/coronadofactory.github.io/blob/master/img/spring/spring-mvc-tomcat1.png)
+![](https://github.com/coronadofactory/coronadofactory.github.io/blob/master/img/spring/spring-mvc-tomcat2.png)
+![](https://github.com/coronadofactory/coronadofactory.github.io/blob/master/img/spring/spring-mvc-tomcat3.png)
