@@ -1,3 +1,8 @@
+## Create columns
+
+    `MYCOLUMN` timestamp NOT NULL default CURRENT_TIMESTAMP on update CURRENT_TIMESTAMP,
+
+
 ## References
 * [MySQL Cheat Sheet](http://www.addedbytes.com/cheat-sheets/mysql-cheat-sheet/)
 
