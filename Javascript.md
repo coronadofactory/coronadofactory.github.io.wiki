@@ -1,15 +1,17 @@
 ### Create Javascript browser button
-    <div id="hola" style="display:none">
-      Hola mundo
-    </div>
+
+
+    <div>Drop this link to  your browser bar:  <a href="#" class="drop">Edit page</a></div>
 
     <script>
-      var p = 'javascript:';
-      var c = "void((function(d){d.getElementById('hola').style.display = 'block';})(document))";
-      var h = p + encodeURIComponent(c);
-   
-      document.write('Drop to your browser bar:  <a href="' + h + '">Say me!</a>');
-    </script>
+    $(document).ready(function() {	
+	var p = 'javascript:';
+	var c = "void((function(d, e){d.getElementsByTagName('body')[0].dispatchEvent(new Event(e));})(document,'EDIT'))";
+	var h = p + encodeURIComponent(c);
+
+	$('.drop').attr('href', h);
+	
+    });
 
 ### Documentation
 
