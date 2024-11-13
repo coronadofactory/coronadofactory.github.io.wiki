@@ -31,7 +31,23 @@
 	document.write('search: '+window.location.search);
 	document.write('hash: '+window.location.hash);
 	document.write('context path: '+window.location.pathname.split('/')[1]);
+
+## Check type
+
+     if (typeof criterium === 'string') {
+     if (typeof criterium === 'object') {
+     if (Object.prototype.toString.call(criterium) === '[object Array]')
+
 	
+### Base 64
+
+	document.write(window.btoa(unescape(encodeURIComponent( "/pepe/pepá.html" ))));
+	document.write(decodeURIComponent(escape(window.atob("L3BlcGUvcGVww6EuaHRtbA=="))));
+
+
+## Browser detect
+
+* [Browser detect](https://www.quirksmode.org/js/detect.html)
 
 ### Documentation
 
@@ -42,9 +58,18 @@
 * [Why JavaScript is the Future of Programming](https://www.pinterest.com/pin/499336677410414068/)
 * [JavaScript for impatient programmers](https://exploringjs.com/impatient-js/toc.html)
 * [asynchronous JS cheatsheet](https://raw.githubusercontent.com/frontarm/async-javascript-cheatsheet/0fc4ce398819501062a9be311d1fcf35ececa00c/async-cheatsheet.png)
+* [JavaScript. The Right Way](http://jstherightway.org)
+* [Classical Inheritance in JavaScript](http://javascript.crockford.com/inheritance.html)
+* [Object-orientation and inheritance in JavaScript: a comprehensive explanation](http://manuel.kiessling.net/2012/03/23/object-orientation-and-inheritance-in-javascript-a-comprehensive-explanation/)
+* [JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/)
+* [Natively Format JavaScript Dates and Times](https://elijahmanor.com/format-js-dates-and-times)
 
+## Factory frameworks
+* [jQuery.com](https://jquery.com)
+* [RequireJS.js](http://requirejs.org)
 
-
-### Libraries
+## Factory Libraries
 * [Garlic.js](http://garlicjs.org)
 * [YUI Compressor](http://yui.github.io/yuicompressor/)
+* [http://www.jcryption.org](jCryption)
+
