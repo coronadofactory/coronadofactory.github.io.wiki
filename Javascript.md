@@ -1,7 +1,7 @@
 ### Create Javascript browser button
 
 
-    <div>Drop this link to  your browser bar:  <a href="#" class="drop">Edit page</a></div>
+    <div>Drop this link to  your browser bar:  <a href="#" id="drop">Edit page</a></div>
 
     <script>
     $(document).ready(function() {	
@@ -9,7 +9,7 @@
 	var c = "void((function(d, e){d.getElementsByTagName('body')[0].dispatchEvent(new Event(e));})(document,'EDIT'))";
 	var h = p + encodeURIComponent(c);
 
-	$('.drop').attr('href', h);
+	document.getElementById('drop').setAttribute('href', h);
 	
     });
 
