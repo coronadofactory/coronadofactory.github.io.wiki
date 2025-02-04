@@ -2,7 +2,7 @@
 # Indexación
 
 * [Resumen de temas sobre rastreo e indexación](https://developers.google.com/search/docs/crawling-indexing?hl=es)
-* [Google Search Console](https://search.google.com/search-console/welcome?action=inspect&sjid=11251341499842445345-EU
+* [Google Search Console](https://search.google.com/search-console/welcome?action=inspect&sjid=11251341499842445345-EU)
 
 # Images
 
