@@ -1,3 +1,7 @@
+## Get new id
+
+    select if(isnull(max(`ID`*1)),1,max(`ID`*1)+1) from `TABLE`
+
 ## Create columns
 
     `MYCOLUMN` timestamp NOT NULL default CURRENT_TIMESTAMP on update CURRENT_TIMESTAMP,
