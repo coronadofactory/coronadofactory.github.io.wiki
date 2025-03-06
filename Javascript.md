@@ -1,3 +1,7 @@
+### Templates
+
+[Template Literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
+
 ### Load script and wait to init
 
     const script = document.createElement('script');
