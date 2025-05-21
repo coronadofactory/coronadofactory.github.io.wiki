@@ -1,8 +1,3 @@
-### Templates
-
-[Template Literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
-
-
 ### Load script for cookie consent
 
     <script type="text/plain" data-cookieconsent="statistics">
@@ -30,6 +25,10 @@
     }
 
     document.body.appendChild(script);
+
+### Templates
+
+[Template Literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 
 
 ### Create Javascript browser button
