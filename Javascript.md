@@ -1,7 +1,17 @@
 ### Load script for cookie consent
 
     <script type="text/plain" data-cookieconsent="statistics">
-      alert('l')
+       const script = document.createElement('script');
+       script.src = 'https://www.googletagmanager.com/gtag/js?id='+TAG;
+
+       script.onload = e => {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', TAG);
+       }
+
+       document.body.appendChild(script);
     </script>
 
     <script>
@@ -12,20 +22,7 @@
       document.head.appendChild(newScript);
     </script>
 
-### Load script and wait to init
-
-    const script = document.createElement('script');
-    script.src = 'https://www.googletagmanager.com/gtag/js?id='+TAG;
-
-    script.onload = e => {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', TAG);
-    }
-
-    document.body.appendChild(script);
-
+¡
 ### Templates
 
 [Template Literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
