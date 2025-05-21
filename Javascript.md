@@ -2,6 +2,22 @@
 
 [Template Literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 
+
+### Load script for cookie consent
+
+
+  <script type="text/plain" data-cookieconsent="statistics">
+     alert('l')
+  </script>
+
+  <script>
+     const content = document.querySelector('script[type="text/plain"][data-cookieconsent*="statistics"]');
+     const newScript = document.createElement('script');
+     newScript.type = 'text/javascript';
+     newScript.appendChild(document.createTextNode(content.textContent));
+     document.head.appendChild(newScript);
+</script>
+
 ### Load script and wait to init
 
     const script = document.createElement('script');
