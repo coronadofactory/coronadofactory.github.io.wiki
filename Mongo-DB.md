@@ -1,3 +1,7 @@
+### Relaciones
+* [https://medium.com/@diego.coder/relaciones-en-mongodb-edf2107a94ad](https://medium.com/@diego.coder/relaciones-en-mongodb-edf2107a94ad) 
+
+
 ### Language
 * [Query Documents](http://docs.mongodb.org/manual/tutorial/query-documents/)
 * [Java MongoDB : Save Image Example](http://www.mkyong.com/mongodb/java-mongodb-save-image-example/)
