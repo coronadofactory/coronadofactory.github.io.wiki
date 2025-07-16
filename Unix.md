@@ -2,12 +2,10 @@
  
 Restore files
 
-Create dir
-
        mkdir /backups/restore
        cd /backups/restore
        tar -tzf nombre-del-fichero.gz | grep algo-que-buscar
-       tar -xvzf nombre-del-fichero.gz path-que-nos-aparece-en-la-busqueda-anterior-agregando-/
+       tar -xvzf nombre-del-fichero.gz path-que-nos-aparece-en-la-busqueda-anterior-que-queremos-recuperar-agregando-/
 
 Clean file
 
