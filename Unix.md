@@ -1,9 +1,14 @@
 # Unix
-
-* [Awk by example, Part 1](http://www.ibm.com/developerworks/linux/library/l-awk1)
-* [Script to stop process](http://oracleflash.com/20/How-to-kill-all-processes-with-one-command-in-Linux.html)
-* [Trap Errors, Exit Codes and Line Numbers within a](http://phaq.phunsites.net/2010/11/22/trap-errors-exit-codes-and-line-numbers-within-a-bash-script/)
  
+Restore files
+
+Create dir
+
+       mkdir /backups/restore
+       cd /backups/restore
+       tar -tzf nombre-del-fichero.gz | grep algo-que-buscar
+       tar -xvzf nombre-del-fichero.gz path-que-nos-aparece-en-la-busqueda-anterior-agregando-/
+
 Clean file
 
 
@@ -88,3 +93,10 @@ Copier multilanguage
 Replace
 
 	find . -name "*.html"  -exec sed -i 's/"\/find/"replace/g' {} \;
+
+
+Library
+* [Awk by example, Part 1](http://www.ibm.com/developerworks/linux/library/l-awk1)
+* [Script to stop process](http://oracleflash.com/20/How-to-kill-all-processes-with-one-command-in-Linux.html)
+* [Trap Errors, Exit Codes and Line Numbers within a](http://phaq.phunsites.net/2010/11/22/trap-errors-exit-codes-and-line-numbers-within-a-bash-script/)
+
