@@ -1,16 +1,19 @@
 # Actualización de Java para compatibilidad con los Web Services de Hacienda 
 
 Soluciona el error 
+
             java.io.IOException: Got PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid     certification path to requested target while opening stream from
 
 
 1. Instalar nueva version de Java
+
       cd /directorio-de-descarga
       curl -LO https://corretto.aws/downloads/latest/amazon-corretto-21-x64-linux-jdk.tar.gz
       cd /usr/java
       tar -xzf /directorio-de-descarga/amazon-corretto-21-x64-linux-jdk.tar.gz
 
 2. Instalar nueva version de las librerías de Web Services
+
       mkdir /usr/java/jaxws
       cd /usr/java/jaxws
       curl -LO https://repo1.maven.org/maven2/com/sun/xml/ws/jaxws-api/2.3.3/jaxws-api-2.3.3.jar
