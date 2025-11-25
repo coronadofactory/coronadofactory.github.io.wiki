@@ -26,4 +26,9 @@ Soluciona el error
 
 3. Apuntar el JAVA_HOME y Classpath contra estas librerías
 
+Si tienes mas problemas, puedes eliminar el optimizer
+
+-Dcom.sun.xml.bind.v2.bytecode.ClassTailor.noOptimize=true
+
+
 
