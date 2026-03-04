@@ -1,3 +1,9 @@
+## Check status queries
+
+   SELECT *
+   FROM INFORMATION_SCHEMA.PROCESSLIST
+   WHERE STATE = 'executing';
+
 ## Get new id
 
     select if(isnull(max(`ID`*1)),1,max(`ID`*1)+1) from `TABLE`
