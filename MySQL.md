@@ -1,8 +1,8 @@
 ## Check status queries
 
-   SELECT *
-   FROM INFORMATION_SCHEMA.PROCESSLIST
-   WHERE STATE = 'executing';
+    SELECT *
+    FROM INFORMATION_SCHEMA.PROCESSLIST
+    WHERE STATE = 'executing';
 
 ## Get new id
 
