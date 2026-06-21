@@ -48,7 +48,7 @@
 ### Hexagonal Architecture Resources
 
 - [Ready for changes with Hexagonal Architecture](https://netflixtechblog.com/ready-for-changes-with-hexagonal-architecture-b315ec967749)
-- [On which layer is the data warehousing interface placed in the hexagonal architecture? - Stack Overflow](https://stackoverflow.com/questions/77726069/on-which-layer-is-the-data-warehousing-interface-placed-in-the-hexagonal-archite) gráfico de portada
+- [On which layer is the data warehousing interface placed in the hexagonal architecture? - Stack Overflow](https://stackoverflow.com/questions/77726069/on-which-layer-is-the-data-warehousing-interface-placed-in-the-hexagonal-archite)
 
 ### Web App
 
