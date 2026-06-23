@@ -81,6 +81,41 @@
 * [Top 10 Essential Tools for Developers](https://gurecci.medium.com/top-10-essential-tools-every-developer-needs-to-make-life-easier-a744711a088b)
 * [VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks)
 
+
+# Gestión Personal, Metodologías y Procedimientos
+
+## Manage Myself
+* [Introduction to the Zettelkasten Method](https://zettelkasten.de/introduction/)
+* [PARA Method: Digital Organization](https://fortelabs.com/blog/para/)
+
+## Project Resources
+* [Guide to Project Management](https://www.pmi.org/learning/library/project-management-guide-4775)
+* [Project Management Body of Knowledge (PMBOK)](https://www.pmi.org/pmbok-guide-standards)
+* [Project Manager](https://www.pmi.org/certifications/project-management-pmp)
+* [Task vs Activities](https://www.projectmanager.com/blog/task-vs-activity)
+* [Platform Manifest](https://www.oreilly.com/library/view/platform-strategy/9781491953044/)
+
+## Agile
+* [The 2020 Scrum Guide™](https://scrumguides.org/scrum-guide.html)
+* [Introduction to Kanban](https://leankit.com/kanban/introduction-to-kanban/)
+* [Agile Study Guide](https://agilealliance.org/agile-resources/)
+* [Sprint Backlog en el marco Scrum](https://scrum.org/resources/what-is-a-sprint-backlog)
+
+## Lean
+* [Toyota’s Six Rules for Kanban](https://www.toyota-forklifts.com/en-us/blog/lean-manufacturing-and-the-six-rules-of-kanban/)
+* [16 Best Manufacturing Processes & Methods](https://www.netsuite.com/portal/resource/articles/manufacturing/manufacturing-processes.shtml)
+* [The Seven Types of Waste (Muda)](https://www.lean.org/lexicon/muda)
+
+## Herramientas
+* [The Business Model Canvas](https://www.strategyzer.com/canvas/business-model-canvas)
+
+## Procedimientos
+* [What is IT Operations Management? (VMware)](https://www.vmware.com/topics/glossary/content/it-operations-management.html)
+
+## Guías
+* [Guía de teletrabajo](https://www.incibe.es/ciudadania/guias/guia-teletrabajo)
+* [10 Tips About Online Copying](https://www.grammarly.com/blog/plagiarism/)
+
 ### Workflows
 * [easy-flows (GitHub)](https://github.com/j-easy/easy-flows)
 * [jworkflow (GitHub)](https://github.com/danielgerlag/jworkflow)
@@ -90,7 +125,6 @@
 
 ### Error Codes
 * [HTTP Status Codes Reference](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
-
 
 ### WebApp Reports
 
