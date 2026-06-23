@@ -1,7 +1,8 @@
 ## Programming Java
 * [High Performance Services using Java](https://www.oracle.com/java/technologies/java-performance.html)
 * [Cheat Sheets for Java Developers](https://www.jrebel.com/blog/java-cheat-sheets)
-
+* [Spring Framework](https://spring.io/)
+* [Spring 2GX](https://spring.io/blog/2012/09/12/spring-2gx-2012-call-for-speakers)
 
 
 ### Actualización de Java para compatibilidad con los Web Services de Hacienda 
