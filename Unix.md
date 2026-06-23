@@ -5,6 +5,14 @@ Big files
        find / -xdev -type f -size +100M -exec ls -lh {} \; 2>/dev/null
 
 
+To find chains
+
+	   find . -name "*.js" -print | xargs grep "connector"
+	   
+Clean file
+
+      truncate -s 0 /logs/file.log
+
 
 Restore files
 
@@ -13,10 +21,6 @@ Restore files
        tar -tzf nombre-del-fichero.gz | grep algo-que-buscar
        tar -xvzf nombre-del-fichero.gz path-que-nos-aparece-en-la-busqueda-anterior-que-queremos-recuperar-agregando-/
 
-Clean file
-
-
-      truncate -s 0 /logs/file.log
 
 Size dir
 
@@ -30,10 +34,7 @@ To edit crontab
 
 	   crontab -e
 
-To find chains
 
-	   find . -name "*.js" -print | xargs grep "connector"
-	   
 	   
 To grep with lines
 
