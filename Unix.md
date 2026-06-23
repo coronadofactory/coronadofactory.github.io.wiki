@@ -1,6 +1,6 @@
 # Unix
  
-Espacio en disco
+Big files
         
        find / -xdev -type f -size +100M -exec ls -lh {} \; 2>/dev/null
 
@@ -17,10 +17,6 @@ Clean file
 
 
       truncate -s 0 /logs/file.log
-
-To search big files
-
-	find . -type f -size +100M
 
 Size dir
 
