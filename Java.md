@@ -1,4 +1,10 @@
-# Actualización de Java para compatibilidad con los Web Services de Hacienda 
+## Programming Java
+* [High Performance Services using Java](https://www.oracle.com/java/technologies/java-performance.html)
+* [Cheat Sheets for Java Developers](https://www.jrebel.com/blog/java-cheat-sheets)
+
+
+
+### Actualización de Java para compatibilidad con los Web Services de Hacienda 
 
 Soluciona el error 
 
