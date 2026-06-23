@@ -1,5 +1,3 @@
-# Welcome to the coronadoland.github.io wiki!
-
 
 ### IT Influencers
 
@@ -64,8 +62,6 @@
 - [What Makes A Senior Engineer](https://engineering.ferocia.com.au/what-makes-a-senior-engineer-3fe9377bea44)
 
 
-## Reports
-
 ### WebApp Reports
 
 - [Global Web Development Market — Business Research Insights 2024](https://www.businessresearchinsights.com/market-reports/web-development-market-109039)
@@ -91,6 +87,37 @@
 - [Octoverse: A new developer joins GitHub every second as AI leads TypeScript to #1](https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/)
 - [NPM Package Comparison & Health Scores](https://www.pkgpulse.com/)
 
+## Patterns
+* [SOLID in React](https://konstantinlebedev.com/solid-in-react/)
+* [9 Laws that Every Software Developer Should Know](https://levelup.gitconnected.com/9-laws-that-every-software-developer-should-know-a5518bfef022)
+* [What is Java Programming Language](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-java-programming-language)
+* [Design Patterns - Martin Fowler](https://martinfowler.com/eaa.html)
+* [The Twelve-Factor App](https://12factor.net/)
+* [How to Best Manage Tech Debt](https://cto.academy/how-to-best-manage-tech-debt/)
+* [7 Most Commonly Used Design Patterns in Work](https://medium.com/@adrian_hempel/7-most-commonly-used-design-patterns-in-work-c5d944e47763)
+
+## Gang of Four (GoF) Design Patterns
+* [Libro: Design Patterns (GoF)](https://www.oreilly.com/library/view/design-patterns-elements/0201633612/)
+* [DigitalOcean: GoF Design Patterns](https://www.digitalocean.com/community/tutorials/gangs-of-four-gof-design-patterns)
+* [Spring Framework Guru: GoF](https://springframework.guru/gang-of-four-design-patterns/)
+* [GeeksforGeeks: Introduction to GoF](https://www.geeksforgeeks.org/introduction-to-gang-of-fourgof-design-patterns/)
+* [Medium: Fundamental Design Patterns](https://medium.com/@liams_o/gang-of-four-fundamental-design-patterns-41a85a562954)
+
+## Frameworks & Herramientas
+* [Top 10 Essential Tools for Developers](https://gurecci.medium.com/top-10-essential-tools-every-developer-needs-to-make-life-easier-a744711a088b)
+* [Spring Framework](https://spring.io/)
+* [Spring 2GX](https://spring.io/blog/2012/09/12/spring-2gx-2012-call-for-speakers)
+* [VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks)
+
+## Workflows
+* [easy-flows (GitHub)](https://github.com/j-easy/easy-flows)
+* [jworkflow (GitHub)](https://github.com/danielgerlag/jworkflow)
+
+## Programming with Love
+* [45 Common Amazon Technical Coding Interview Questions](https://www.educative.io/blog/amazon-coding-interview-questions)
+
+## Error Codes
+* [HTTP Status Codes Reference](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 
 ### Software archeology
 
