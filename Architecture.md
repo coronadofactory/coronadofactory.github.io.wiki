@@ -6,8 +6,7 @@
 
 ### GraphQL
 
-* [https://www.graphql-js.org/docs/](GraphQL.js Documentation)
-
+* [GraphQL.js Documentation](https://www.graphql-js.org/docs/)
 
 ### Rendering
 
