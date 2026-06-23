@@ -1,3 +1,31 @@
+### Documentation
+* [JavaScript in Plain English](https://javascript.plainenglish.io/)
+* [Master JavaScript Map: Tips, Tricks & Examples](https://javascript.plainenglish.io/master-javascript-map-tips-tricks-real-world-examples-9e8c56c25d8a)
+* [7 JavaScript Patterns Senior Developers Use](https://javascript.plainenglish.io/7-javascript-patterns-senior-developers-use-that-juniors-miss-completely-d7515615eefa)
+* [Advanced Concurrency Patterns in JS](https://medium.com/@artemkhrenov/advanced-concurrency-patterns-in-javascript-semaphore-mutex-read-write-lock-deadlock-prevention-79e8bffb5b81)
+* [JavaScript Tutorial](https://www.geeksforgeeks.org/javascript/)
+* [Classical Inheritance in JavaScript](http://javascript.crockford.com/inheritance.html)
+* [Object-orientation and inheritance in JavaScript: a comprehensive explanation](http://manuel.kiessling.net/2012/03/23/object-orientation-and-inheritance-in-javascript-a-comprehensive-explanation/)
+* [JS CheatSheet](https://htmlcheatsheet.com/js/)
+* [Why JavaScript is the Future of Programming](https://www.pinterest.com/pin/499336677410414068/)
+* [JavaScript for impatient programmers](https://exploringjs.com/impatient-js/toc.html)
+* [asynchronous JS cheatsheet](https://raw.githubusercontent.com/frontarm/async-javascript-cheatsheet/0fc4ce398819501062a9be311d1fcf35ececa00c/async-cheatsheet.png)
+* [JavaScript. The Right Way](http://jstherightway.org)
+* [Classical Inheritance in JavaScript](http://javascript.crockford.com/inheritance.html)
+* [Object-orientation and inheritance in JavaScript: a comprehensive explanation](http://manuel.kiessling.net/2012/03/23/object-orientation-and-inheritance-in-javascript-a-comprehensive-explanation/)
+* [JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/)
+* [Natively Format JavaScript Dates and Times](https://elijahmanor.com/format-js-dates-and-times)
+
+## Factory frameworks
+* [jQuery.com](https://jquery.com)
+* [RequireJS.js](http://requirejs.org)
+
+## Factory Libraries
+* [Garlic.js](http://garlicjs.org)
+* [YUI Compressor](http://yui.github.io/yuicompressor/)
+* [http://www.jcryption.org](jCryption)
+
+
 ### Load script for cookie consent
 
     <script type="text/plain" data-cookieconsent="statistics">
@@ -78,28 +106,4 @@
 ## Browser detect
 
 * [Browser detect](https://www.quirksmode.org/js/detect.html)
-
-### Documentation
-
-* [JavaScript Tutorial](https://www.geeksforgeeks.org/javascript/)
-* [Classical Inheritance in JavaScript](http://javascript.crockford.com/inheritance.html)
-* [Object-orientation and inheritance in JavaScript: a comprehensive explanation](http://manuel.kiessling.net/2012/03/23/object-orientation-and-inheritance-in-javascript-a-comprehensive-explanation/)
-* [JS CheatSheet](https://htmlcheatsheet.com/js/)
-* [Why JavaScript is the Future of Programming](https://www.pinterest.com/pin/499336677410414068/)
-* [JavaScript for impatient programmers](https://exploringjs.com/impatient-js/toc.html)
-* [asynchronous JS cheatsheet](https://raw.githubusercontent.com/frontarm/async-javascript-cheatsheet/0fc4ce398819501062a9be311d1fcf35ececa00c/async-cheatsheet.png)
-* [JavaScript. The Right Way](http://jstherightway.org)
-* [Classical Inheritance in JavaScript](http://javascript.crockford.com/inheritance.html)
-* [Object-orientation and inheritance in JavaScript: a comprehensive explanation](http://manuel.kiessling.net/2012/03/23/object-orientation-and-inheritance-in-javascript-a-comprehensive-explanation/)
-* [JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/)
-* [Natively Format JavaScript Dates and Times](https://elijahmanor.com/format-js-dates-and-times)
-
-## Factory frameworks
-* [jQuery.com](https://jquery.com)
-* [RequireJS.js](http://requirejs.org)
-
-## Factory Libraries
-* [Garlic.js](http://garlicjs.org)
-* [YUI Compressor](http://yui.github.io/yuicompressor/)
-* [http://www.jcryption.org](jCryption)
 
